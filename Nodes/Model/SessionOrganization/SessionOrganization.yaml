@@ -1,0 +1,14 @@
+Name: SessionOrganization
+Type: FolderType
+Children:
+- Name: dedicatedSession
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: MobileSession
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: oneViewSession
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- File: webClientsOrganization/webClientsOrganization.yaml
