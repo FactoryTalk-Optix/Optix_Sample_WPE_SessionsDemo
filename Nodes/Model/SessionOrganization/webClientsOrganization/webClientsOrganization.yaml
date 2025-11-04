@@ -24,7 +24,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient1"
+          Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient1"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -34,7 +34,7 @@ Children:
       - Name: Value
         Type: BaseDataVariableType
         DataType: NodeId
-        Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient1"
+        Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient1"
     - Name: Pair3
       Type: ValueMapPair
       Children:
@@ -45,7 +45,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient2"
+          Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient2"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -55,7 +55,7 @@ Children:
       - Name: Value
         Type: BaseDataVariableType
         DataType: NodeId
-        Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient2"
+        Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient2"
     - Name: Pair4
       Type: ValueMapPair
       Children:
@@ -66,7 +66,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient3"
+          Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient3"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -76,7 +76,7 @@ Children:
       - Name: Value
         Type: BaseDataVariableType
         DataType: NodeId
-        Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient3"
+        Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient3"
 - Name: keys
   Type: BaseObjectType
   Children:
@@ -341,7 +341,7 @@ Children:
           - Name: DynamicLink
             Type: DynamicLink
             DataType: NodePath
-            Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient1"
+            Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient1"
             Children:
             - Name: Mode
               Type: BaseVariableType
@@ -394,7 +394,7 @@ Children:
           - Name: DynamicLink
             Type: DynamicLink
             DataType: NodePath
-            Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient2"
+            Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient2"
             Children:
             - Name: Mode
               Type: BaseVariableType
@@ -447,7 +447,7 @@ Children:
           - Name: DynamicLink
             Type: DynamicLink
             DataType: NodePath
-            Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient3"
+            Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient3"
             Children:
             - Name: Mode
               Type: BaseVariableType
@@ -522,7 +522,7 @@ Children:
           - Name: ns=3;ObjectPointer
             Type: NodePointer
             DataType: NodeId
-            Value: "/Objects/Optix_Sample_WPE_SessionsDemo/NetLogic/uniqueClientHelper"
+            Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/NetLogic/uniqueClientHelper"
             Children:
             - Name: Kind
               Type: PropertyType

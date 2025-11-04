@@ -201,7 +201,7 @@ Children:
   - Name: StartWindow
     Type: NodePointer
     DataType: NodeId
-    Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/MainWindow"
+    Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/MainWindow"
     Children:
     - Name: Kind
       Type: PropertyType
@@ -210,7 +210,7 @@ Children:
   - Name: StyleSheet
     Type: NodePointer
     DataType: NodeId
-    Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/DefaultStyleSheet"
+    Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/DefaultStyleSheet"
     Children:
     - Name: Kind
       Type: PropertyType
@@ -244,7 +244,7 @@ Children:
   - Name: StartWindow
     Type: NodePointer
     DataType: NodeId
-    Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/MainWindow"
+    Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/MainWindow"
     Children:
     - Name: Kind
       Type: PropertyType
@@ -253,7 +253,7 @@ Children:
   - Name: StyleSheet
     Type: NodePointer
     DataType: NodeId
-    Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/DefaultStyleSheet"
+    Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/DefaultStyleSheet"
     Children:
     - Name: Kind
       Type: PropertyType
@@ -409,7 +409,7 @@ Children:
           DataType: NodeId
           ReferenceType: HasParameter
           ModellingRule: Optional
-          Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/NativePanel/Native"
+          Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/NativePanel/Native"
         - Name: FalseValue
           Type: BaseDataVariableType
           DataType: NodeId
@@ -426,13 +426,13 @@ Children:
               - Name: DynamicLink
                 Type: DynamicLink
                 DataType: NodePath
-                Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/oneViewSession"
+                Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/oneViewSession"
             - Name: TrueValue
               Type: BaseDataVariableType
               DataType: NodeId
               ReferenceType: HasParameter
               ModellingRule: Optional
-              Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/NativePanel/Native"
+              Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/NativePanel/Native"
             - Name: FalseValue
               Type: BaseDataVariableType
               DataType: NodeId
@@ -472,12 +472,12 @@ Children:
                       - Name: DynamicLink
                         Type: DynamicLink
                         DataType: NodePath
-                        Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/MobileSession"
+                        Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/MobileSession"
                 - Name: TrueValue
                   Type: BaseDataVariableType
                   DataType: NodeId
                   ReferenceType: HasParameter
-                  Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient"
+                  Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient"
                   Children:
                   - Name: ConditionalConverter1
                     Type: ConditionalConverter
@@ -490,7 +490,7 @@ Children:
                       - Name: DynamicLink
                         Type: DynamicLink
                         DataType: NodePath
-                        Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/dedicatedSession"
+                        Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/dedicatedSession"
                     - Name: TrueValue
                       Type: BaseDataVariableType
                       DataType: NodeId
@@ -522,11 +522,11 @@ Children:
                               - Name: DynamicLink
                                 Type: DynamicLink
                                 DataType: NodePath
-                                Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient1"
+                                Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient1"
                             - Name: Value
                               Type: BaseDataVariableType
                               DataType: NodeId
-                              Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient1"
+                              Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient1"
                           - Name: Pair3
                             Type: ValueMapPair
                             Children:
@@ -537,11 +537,11 @@ Children:
                               - Name: DynamicLink
                                 Type: DynamicLink
                                 DataType: NodePath
-                                Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient2"
+                                Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient2"
                             - Name: Value
                               Type: BaseDataVariableType
                               DataType: NodeId
-                              Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient2"
+                              Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient2"
                           - Name: Pair4
                             Type: ValueMapPair
                             Children:
@@ -552,23 +552,23 @@ Children:
                               - Name: DynamicLink
                                 Type: DynamicLink
                                 DataType: NodePath
-                                Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/keys/webClient3"
+                                Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/keys/webClient3"
                             - Name: Value
                               Type: BaseDataVariableType
                               DataType: NodeId
-                              Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient3"
+                              Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient3"
                     - Name: FalseValue
                       Type: BaseDataVariableType
                       DataType: NodeId
                       ReferenceType: HasParameter
                       ModellingRule: Optional
-                      Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/WebClient"
+                      Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/WebClient"
                 - Name: FalseValue
                   Type: BaseDataVariableType
                   DataType: NodeId
                   ReferenceType: HasParameter
                   ModellingRule: Optional
-                  Value: "/Objects/Optix_Sample_WPE_SessionsDemo/UI/Panels/Mobile"
+                  Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/UI/Panels/Mobile"
     - Name: CurrentPanel
       Type: NodePointer
       DataType: NodeId

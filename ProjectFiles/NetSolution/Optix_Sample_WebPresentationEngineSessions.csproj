@@ -15,5 +15,5 @@
   <PropertyGroup>
     <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
   </PropertyGroup>
-  <Import Project="Optix_Sample_WPE_SessionsDemo.references"/>
+  <Import Project="Optix_Sample_WebPresentationEngineSessions.references"/>
 </Project>

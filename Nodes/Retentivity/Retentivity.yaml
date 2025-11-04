@@ -10,7 +10,7 @@ Children:
     - Name: Node1
       Type: NodePointer
       DataType: NodeId
-      Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Security"
+      Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Security"
       Children:
       - Name: Kind
         Type: PropertyType
@@ -37,7 +37,7 @@ Children:
     - Name: Node1
       Type: NodePointer
       DataType: NodeId
-      Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Alarms"
+      Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Alarms"
       Children:
       - Name: Kind
         Type: PropertyType

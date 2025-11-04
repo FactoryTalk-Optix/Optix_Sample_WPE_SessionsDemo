@@ -1,5 +1,5 @@
 Project:
- Name: Optix_Sample_WPE_SessionsDemo_Design
+ Name: Optix_Sample_WebPresentationEngineSessions_Design
  ProjectNamespaceIndex: 6
  Description: ''
  Company: ''
@@ -9,8 +9,8 @@ Project:
  CoreVersion: 4.2
  Dependencies:
   2:
-   Uri: Optix_Sample_WPE_SessionsDemo
-   RelativePath: Optix_Sample_WPE_SessionsDemo.optix
+   Uri: Optix_Sample_WebPresentationEngineSessions
+   RelativePath: Optix_Sample_WebPresentationEngineSessions.optix
   3:
    Uri: 'urn:FTOptix:CoreBase'
    Module: FTOptix.CoreBase

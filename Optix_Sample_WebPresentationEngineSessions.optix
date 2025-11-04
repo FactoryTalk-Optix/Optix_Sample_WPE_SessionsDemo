@@ -1,6 +1,6 @@
 Project:
- Name: Optix_Sample_WPE_SessionsDemo
- GUID: e0fec6363a2f3abfc4daad1feb1a8066
+ Name: Optix_Sample_WebPresentationEngineSessions
+ GUID: 0f6dd1a7cd36e10ceafa7acffb432a85
  ProjectNamespaceIndex: 16
  Description: ''
  Company: ''
@@ -77,4 +77,4 @@ Project:
   ReferenceTypes: 0
   Files: 27
  Nodes:
- - File: Nodes/Optix_Sample_WPE_SessionsDemo.yaml
+ - File: Nodes/Optix_Sample_WebPresentationEngineSessions.yaml

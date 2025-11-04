@@ -103,7 +103,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/oneViewSession"
+          Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/oneViewSession"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -188,7 +188,7 @@ Children:
         - Name: DynamicLink
           Type: DynamicLink
           DataType: NodePath
-          Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/MobileSession"
+          Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/MobileSession"
           Children:
           - Name: Mode
             Type: BaseVariableType
@@ -257,7 +257,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/oneViewSession"
+              Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/oneViewSession"
     - Name: Panel1
       Type: Panel
       Children:
@@ -281,7 +281,7 @@ Children:
           - Name: DynamicLink
             Type: DynamicLink
             DataType: NodePath
-            Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/dedicatedSession"
+            Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/dedicatedSession"
             Children:
             - Name: Mode
               Type: BaseVariableType
@@ -401,7 +401,7 @@ Children:
                   Type: BaseDataVariableType
                   DataType: NodeId
                   Description: {"NamespaceIndex":5,"TextId":"OpenDialogDialogDescription"}
-                  Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/webClientsOrganization/webClients"
+                  Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/webClientsOrganization/webClients"
                 - Name: AliasNode
                   Type: BaseDataVariableType
                   DataType: NodeId
@@ -481,4 +481,4 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Model/SessionOrganization/oneViewSession"
+              Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Model/SessionOrganization/oneViewSession"

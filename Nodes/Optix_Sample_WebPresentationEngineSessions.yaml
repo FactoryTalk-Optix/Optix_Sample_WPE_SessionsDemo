@@ -1,4 +1,4 @@
-Name: Optix_Sample_WPE_SessionsDemo
+Name: Optix_Sample_WebPresentationEngineSessions
 Type: ProjectFolder
 Children:
 - Name: Localization
@@ -22,7 +22,7 @@ Children:
   - Name: DefaultUserFolder
     Type: NodePointer
     DataType: NodeId
-    Value: "/Objects/Optix_Sample_WPE_SessionsDemo/Security/Users"
+    Value: "/Objects/Optix_Sample_WebPresentationEngineSessions/Security/Users"
     Children:
     - Name: Kind
       Type: PropertyType
